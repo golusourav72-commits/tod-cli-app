@@ -1,0 +1,12 @@
+{
+  "name": "todo-cli-app",
+  "version": "1.0.0",
+  "description": "A simple CLI To-Do app using Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["cli", "todo", "nodejs"],
+  "author": "Sourav",
+  "license": "MIT"
+}
